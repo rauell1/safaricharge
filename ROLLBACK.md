@@ -55,6 +55,7 @@ git checkout rollback/<name> -- src/path/to/file.ts
 
 | # | Branch | Pinned Commit | Description | Date |
 |---|--------|--------------|-------------|------|
+| 512 | `rollback/docs-auto-regenerate-codebase-map-md-s-2026-12-24-7693cd6` | `7693cd6` | docs(auto): regenerate CODEBASE_MAP.md [skip ci] (1f +1/-1) | 2026-12-24 |
 | 511 | `rollback/docs-auto-regenerate-codebase-map-md-s-2026-12-23-fb52433` | `fb52433` | docs(auto): regenerate CODEBASE_MAP.md [skip ci] (1f +1/-1) | 2026-12-23 |
 | 510 | `rollback/docs-auto-regenerate-codebase-map-md-s-2026-12-22-66034bc` | `66034bc` | docs(auto): regenerate CODEBASE_MAP.md [skip ci] (1f +1/-1) | 2026-12-22 |
 | 509 | `rollback/docs-auto-regenerate-codebase-map-md-s-2026-12-21-c15556c` | `c15556c` | docs(auto): regenerate CODEBASE_MAP.md [skip ci] (1f +1/-1) | 2026-12-21 |
@@ -5477,6 +5478,16 @@ git checkout rollback/<name> -- src/path/to/file.ts
 - **Commit**: `fb524338bdcb34536f4093ee9fbf5b35f1c97c16`
 - **Subject**: docs(auto): regenerate CODEBASE_MAP.md [skip ci]
 - **Date**: 2026-12-23
+- **Changed**: 1 file(s), +1/-1 lines
+- **Auto-generated**: yes (by update-rollback.yml)
+---
+
+## Snapshot #512 — `rollback/docs-auto-regenerate-codebase-map-md-s-2026-12-24-7693cd6`
+
+- **Branch**: `rollback/docs-auto-regenerate-codebase-map-md-s-2026-12-24-7693cd6`
+- **Commit**: `7693cd60e478211007c69969fac62973d053c96c`
+- **Subject**: docs(auto): regenerate CODEBASE_MAP.md [skip ci]
+- **Date**: 2026-12-24
 - **Changed**: 1 file(s), +1/-1 lines
 - **Auto-generated**: yes (by update-rollback.yml)
 
